@@ -1,0 +1,6 @@
+{
+  "name": "Metro Rush: Rooftop Parkour",
+  "description": "High-speed 3D endless parkour runner across futuristic neon metro trains, elevated sky-bridges, and midnight rooftops with procedural synthwave audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
